@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Diagram of finishing and packing a printed part">
+  <rect width="640" height="400" fill="#EFE9E0"/>
+  <g fill="#FFFDFA" stroke="#141310" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M120 300l80-46 80 46-80 46z"/>
+    <path d="M120 300v-58l80-46v58z" fill="#F7F3ED"/>
+    <path d="M280 300v-58l80-46v58z"/>
+    <path d="M200 254v-58l80-46 80 46v58l-80 46z" fill="#EFE9E0"/>
+  </g>
+  <g fill="none" stroke="#141310" stroke-width="2.5">
+    <rect x="400" y="150" width="130" height="46" rx="6" fill="#FFFDFA"/>
+    <path d="M414 172h102" stroke-opacity=".4"/>
+    <rect x="400" y="212" width="130" height="46" rx="6" fill="#F1DCD1" stroke="#C25B34"/>
+  </g>
+  <text x="400" y="290" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">FINISH</text>
+  <text x="400" y="308" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">PACK</text>
+  <path d="M330 180h44M330 180l8-8M330 180l8 8" fill="none" stroke="#141310" stroke-width="2"/>
+</svg>

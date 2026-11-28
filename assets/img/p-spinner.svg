@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="245 170 310 745" width="310" height="745" role="img" aria-label="Line illustration of the Orbit spinner keychain">
+  <defs>
+    <pattern id="lay" width="10" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H10" stroke="#141310" stroke-opacity=".12" stroke-width="1.3"/>
+    </pattern>
+    <clipPath id="bodyClip">
+      <path d="M400 372 523 443v144L400 658 277 587V443z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="880" rx="150" ry="22" fill="#141310" opacity=".07"/>
+
+  <circle cx="400" cy="248" r="64" fill="none" stroke="#141310" stroke-width="3"/>
+  <circle cx="400" cy="248" r="52" fill="none" stroke="#141310" stroke-width="2" stroke-opacity=".28"/>
+
+  <path d="M392 310h16v70h-16z" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+
+  <path d="M400 372 523 443v144L400 658 277 587V443z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#bodyClip)"><rect x="260" y="360" width="280" height="310" fill="url(#lay)"/></g>
+
+  <g fill="none" stroke="#C25B34" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12" opacity=".85">
+    <path d="M262 470a138 138 0 0 0 10 96"/>
+    <path d="M538 470a138 138 0 0 1-10 96"/>
+  </g>
+
+  <path d="M400 424c30 0 46 16 58 44s-2 52-22 62-48 2-60-20-16-46 0-64 14-22 24-22z" fill="#F1DCD1" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M400 424c30 0 46 16 58 44" fill="none" stroke="#C25B34" stroke-width="4"/>
+  <circle cx="400" cy="516" r="24" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+  <circle cx="400" cy="516" r="9" fill="#141310"/>
+
+  <path d="M318 470h-30M482 470h30" stroke="#141310" stroke-width="3" stroke-opacity=".25"/>
+</svg>

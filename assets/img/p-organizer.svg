@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="145 285 510 565" width="510" height="565" role="img" aria-label="Line illustration of the Grid desk organizer">
+  <defs>
+    <pattern id="lay" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4H12" stroke="#141310" stroke-opacity=".13" stroke-width="1.4"/>
+    </pattern>
+    <clipPath id="leftFace"><path d="M180 470 400 600v170L180 640z"/></clipPath>
+    <clipPath id="rightFace"><path d="M400 600 620 470v170L400 770z"/></clipPath>
+    <clipPath id="cavity"><path d="M400 374 586 470 400 566 214 470z"/></clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="800" rx="250" ry="34" fill="#141310" opacity=".07"/>
+
+  <path d="M180 470 400 600v170L180 640z" fill="#EFE9E0" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#leftFace)"><rect x="160" y="450" width="260" height="340" fill="url(#lay)"/></g>
+
+  <path d="M400 600 620 470v170L400 770z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#rightFace)"><rect x="380" y="450" width="260" height="340" fill="url(#lay)"/></g>
+
+  <path d="M400 340 620 470 400 600 180 470z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M400 374 586 470 400 566 214 470z" fill="#E7E0D5" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+
+  <g stroke="#141310" stroke-width="3" stroke-linecap="round">
+    <path d="M400 374v192" stroke-opacity=".55"/>
+    <path d="M214 470h372" stroke-opacity=".55"/>
+  </g>
+
+  <g>
+    <rect x="286" y="316" width="15" height="196" rx="7" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+    <path d="M286 356h15" stroke="#C25B34" stroke-width="5"/>
+    <rect x="330" y="352" width="14" height="152" rx="7" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+    <path d="M330 390h14" stroke="#C25B34" stroke-width="5"/>
+    <rect x="372" y="330" width="15" height="176" rx="7" fill="#EFE9E0" stroke="#141310" stroke-width="3"/>
+    <rect x="416" y="368" width="14" height="138" rx="7" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+    <path d="M416 404h14" stroke="#C25B34" stroke-width="5"/>
+  </g>
+
+  <path d="M214 470 400 566" stroke="#141310" stroke-width="3" stroke-opacity=".4"/>
+  <path d="M586 470 400 566" stroke="#141310" stroke-width="3" stroke-opacity=".4"/>
+</svg>

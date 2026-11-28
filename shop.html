@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — macruk</title>
+<meta name="description" content="The macruk collection: 3D-printed lighting, desk organisers, storage, keychains and planters. All pieces in development.">
+<meta name="theme-color" content="#f7f3ed">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="shop">
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <div class="page-head__row">
+        <div class="stack gap-s">
+          <p class="eyebrow">The collection</p>
+          <h1>Objects worth printing.</h1>
+        </div>
+        <p class="small muted" style="max-width:34ch">Six pieces in development. Each one is made to order — so colour, finish and personalisation are decided with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-bottom:clamp(3rem,6vw,6rem)">
+    <div class="shop-layout">
+
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="fgroup">
+          <div class="fgroup__h">Category</div>
+          <label class="fopt"><input type="checkbox" data-filter-cat value="lighting"> Lighting</label>
+          <label class="fopt"><input type="checkbox" data-filter-cat value="desk"> Desk &amp; workspace</label>
+          <label class="fopt"><input type="checkbox" data-filter-cat value="storage"> Storage</label>
+          <label class="fopt"><input type="checkbox" data-filter-cat value="keychains"> Keychains</label>
+          <label class="fopt"><input type="checkbox" data-filter-cat value="planters"> Planters</label>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup__h">Availability</div>
+          <p class="small muted" style="font-size:.8rem">Every piece is currently in development. Prices and specifications are confirmed per enquiry.</p>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup__h">Custom</div>
+          <p class="small muted" style="font-size:.8rem">Not seeing it? Custom printing and personalisation are open.</p>
+          <a class="link-u" href="custom-printing.html" style="margin-top:.35rem">Start a custom print</a>
+        </div>
+
+        <button class="btn btn--ghost btn--sm" id="shopClear">Clear filters</button>
+      </aside>
+
+      <div>
+        <div class="shop-bar">
+          <span class="shop-count" id="shopCount">6 pieces</span>
+          <div style="display:flex;gap:.75rem;align-items:center;flex-wrap:wrap">
+            <button class="btn btn--ghost btn--sm filters-toggle" id="filtersToggle">Filters</button>
+            <label class="shop-sort" for="shopSort">Sort
+              <select id="shopSort">
+                <option value="featured">Featured</option>
+                <option value="az">A–Z</option>
+                <option value="za">Z–A</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="pgrid" id="shopGrid"></div>
+
+        <div class="note" style="margin-top:2rem">
+          <span><b>About pricing.</b> Prices are not published while the collection is finalised. Nothing is charged until you approve a written quote — so the price you see later is the price you agreed.</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+</body>
+</html>

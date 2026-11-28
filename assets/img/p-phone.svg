@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="225 165 330 760" width="330" height="760" role="img" aria-label="Line illustration of the Dock phone holder keychain">
+  <defs>
+    <pattern id="lay" width="10" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H10" stroke="#141310" stroke-opacity=".12" stroke-width="1.3"/>
+    </pattern>
+    <clipPath id="standClip"><path d="M250 726h300l-52-86H302z"/></clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="884" rx="200" ry="26" fill="#141310" opacity=".07"/>
+
+  <g transform="rotate(-7 400 520)">
+    <rect x="296" y="212" width="208" height="420" rx="30" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+    <rect x="312" y="240" width="176" height="352" rx="14" fill="#EFE9E0" stroke="#141310" stroke-width="2" stroke-opacity=".5"/>
+    <path d="M372 228h56" stroke="#141310" stroke-width="4" stroke-linecap="round"/>
+    <path d="M296 590h208" stroke="#141310" stroke-width="3"/>
+    <circle cx="400" cy="606" r="7" fill="none" stroke="#141310" stroke-width="2" stroke-opacity=".45"/>
+  </g>
+
+  <path d="M250 726h300l-52-86H302z" fill="#E7E0D5" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#standClip)"><rect x="240" y="630" width="320" height="110" fill="url(#lay)"/></g>
+  <path d="M250 726h300" stroke="#C25B34" stroke-width="5" stroke-linecap="round"/>
+  <path d="M302 640h196" stroke="#141310" stroke-width="3" stroke-opacity=".35"/>
+
+  <path d="M470 726c26 0 40 14 40 34s-14 34-40 34" fill="none" stroke="#141310" stroke-width="3"/>
+  <circle cx="470" cy="812" r="30" fill="none" stroke="#141310" stroke-width="3"/>
+  <circle cx="470" cy="812" r="20" fill="none" stroke="#141310" stroke-width="2" stroke-opacity=".3"/>
+</svg>

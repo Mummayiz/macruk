@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Diagram of a filament spool and material swatches">
+  <rect width="640" height="400" fill="#EFE9E0"/>
+  <g fill="none" stroke="#141310" stroke-width="2.5">
+    <circle cx="250" cy="190" r="110" fill="#FFFDFA"/>
+    <circle cx="250" cy="190" r="78" stroke-opacity=".5"/>
+    <circle cx="250" cy="190" r="30" fill="#EFE9E0"/>
+    <path d="M250 80a110 110 0 0 1 110 110" stroke="#C25B34" stroke-width="4"/>
+  </g>
+  <path d="M360 190c60 0 70 40 40 70s-30 60 10 70" fill="none" stroke="#141310" stroke-width="2.5"/>
+  <g fill="#FFFDFA" stroke="#141310" stroke-width="2.5">
+    <rect x="430" y="300" width="52" height="52" rx="4"/>
+    <rect x="494" y="300" width="52" height="52" rx="4"/>
+    <rect x="558" y="300" width="52" height="52" rx="4"/>
+  </g>
+  <path d="M430 300h52v52h-52z" fill="#F1DCD1" stroke="#C25B34" stroke-width="2.5"/>
+  <text x="430" y="288" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">MATERIAL</text>
+  <path d="M170 340h160" stroke="#141310" stroke-width="1" stroke-opacity=".2"/>
+  <text x="170" y="362" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">FILAMENT</text>
+</svg>

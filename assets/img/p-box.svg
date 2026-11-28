@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 300 480 635" width="480" height="635" role="img" aria-label="Line illustration of the Pebble mini box with lid ajar">
+  <defs>
+    <pattern id="lay" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4H12" stroke="#141310" stroke-opacity=".13" stroke-width="1.4"/>
+    </pattern>
+    <clipPath id="bLeft"><path d="M200 600 400 715v150L200 750z"/></clipPath>
+    <clipPath id="bRight"><path d="M400 715 600 600v150L400 865z"/></clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="890" rx="230" ry="30" fill="#141310" opacity=".07"/>
+
+  <path d="M200 600 400 715v150L200 750z" fill="#EFE9E0" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#bLeft)"><rect x="180" y="580" width="240" height="320" fill="url(#lay)"/></g>
+
+  <path d="M400 715 600 600v150L400 865z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#bRight)"><rect x="380" y="580" width="240" height="320" fill="url(#lay)"/></g>
+
+  <path d="M400 485 600 600 400 715 200 600z" fill="#E7E0D5" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M400 521 563 600 400 679 237 600z" fill="#D9D0C2" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+
+  <path d="M400 470 620 585 400 700 180 585z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M400 506 583 585 400 664 217 585z" fill="#F4EFE7" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+
+  <path d="M180 585v46l220 115 220-115v-46" fill="none" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M400 700v46" stroke="#141310" stroke-width="3" stroke-opacity=".3"/>
+
+  <path d="M300 640h60" stroke="#C25B34" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="400" cy="585" r="9" fill="#C25B34"/>
+</svg>

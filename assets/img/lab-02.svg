@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Diagram of an FDM printer gantry and build plate">
+  <rect width="640" height="400" fill="#EFE9E0"/>
+  <g fill="none" stroke="#141310" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="110" y="52" width="420" height="296" rx="8" fill="none"/>
+    <path d="M150 120h340" stroke-width="5" stroke-linecap="round"/>
+    <rect x="296" y="104" width="48" height="34" rx="6" fill="#FFFDFA"/>
+    <path d="M320 138v26l-12 22h24z" fill="#FFFDFA"/>
+    <path d="M150 300h340" stroke-width="4"/>
+    <path d="M150 300v-30h340v30" fill="#F7F3ED"/>
+  </g>
+  <g fill="#FFFDFA" stroke="#141310" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M268 300h104v-14h-104z"/>
+    <path d="M262 286h116v-14H262z"/>
+    <path d="M256 272h128v-14H256z"/>
+  </g>
+  <path d="M320 162v18" stroke="#C25B34" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="320" cy="160" r="4" fill="#C25B34"/>
+  <g stroke="#141310" stroke-width="1.5" stroke-opacity=".25">
+    <path d="M196 120v180M444 120v180"/>
+  </g>
+  <text x="150" y="88" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">GANTRY</text>
+  <text x="466" y="326" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#726D60">BUILD PLATE</text>
+</svg>

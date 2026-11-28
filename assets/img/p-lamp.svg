@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 275 460 625" width="460" height="625" role="img" aria-label="Line illustration of the Halo table lamp">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="55%" r="50%">
+      <stop offset="0" stop-color="#F2BE8C" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#F2BE8C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5CB9F" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#F5CB9F" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="lay" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4H12" stroke="#141310" stroke-opacity=".15" stroke-width="1.4"/>
+    </pattern>
+    <clipPath id="shadeClip">
+      <path d="M232 566C244 392 326 302 400 302s156 90 168 264z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="848" rx="198" ry="26" fill="#141310" opacity=".08"/>
+  <ellipse cx="400" cy="620" rx="310" ry="250" fill="url(#glow)"/>
+
+  <path d="M258 574 200 812h400L542 574z" fill="url(#cone)"/>
+
+  <path d="M296 806h208c9 0 16 7 16 16v6c0 13-11 24-24 24H304c-13 0-24-11-24-24v-6c0-9 7-16 16-16z" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+  <ellipse cx="400" cy="806" rx="106" ry="15" fill="#EFE9E0" stroke="#141310" stroke-width="3"/>
+
+  <path d="M388 556h24v252h-24z" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+
+  <path d="M232 566C244 392 326 302 400 302s156 90 168 264z" fill="#FFFDFA" stroke="#141310" stroke-width="3"/>
+  <g clip-path="url(#shadeClip)">
+    <rect x="220" y="290" width="360" height="292" fill="url(#lay)"/>
+  </g>
+  <path d="M262 566c14-134 70-206 138-206s124 72 138 206" fill="none" stroke="#141310" stroke-opacity=".3" stroke-width="2" stroke-dasharray="6 9"/>
+  <path d="M232 566h336" stroke="#141310" stroke-width="3"/>
+  <path d="M240 566h320" stroke="#C25B34" stroke-width="5" stroke-linecap="round"/>
+</svg>

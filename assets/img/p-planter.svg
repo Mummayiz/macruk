@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="235 365 330 575" width="330" height="575" role="img" aria-label="Line illustration of the Terra detachable planter">
+  <defs>
+    <pattern id="lay" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4H12" stroke="#141310" stroke-opacity=".13" stroke-width="1.4"/>
+    </pattern>
+    <clipPath id="potClip"><path d="M292 566h216l-30 214c-2 16-14 26-30 26H352c-16 0-28-10-30-26z"/></clipPath>
+  </defs>
+
+  <ellipse cx="400" cy="900" rx="200" ry="26" fill="#141310" opacity=".07"/>
+
+  <g fill="none" stroke="#141310" stroke-width="3" stroke-linecap="round">
+    <path d="M400 556c0-60-14-104-56-134" stroke-width="4"/>
+    <path d="M400 556c0-74 22-118 62-150" stroke-width="4"/>
+    <path d="M400 556c0-46 4-84 10-116" stroke-width="4"/>
+  </g>
+  <g stroke="#141310" stroke-width="3" stroke-linejoin="round">
+    <path d="M344 422c-46-6-70-34-64-70 34-6 62 12 70 42 2 12 0 22-6 28z" fill="#FFFDFA"/>
+    <path d="M462 406c40-16 60-48 48-80-34 0-56 22-58 52-2 12 2 22 10 28z" fill="#FFFDFA"/>
+    <path d="M410 440c8-40 34-62 68-58-2 32-24 54-52 60-8 2-14 0-16-2z" fill="#EFE9E0"/>
+  </g>
+
+  <path d="M292 566h216l-30 214c-2 16-14 26-30 26H352c-16 0-28-10-30-26z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#potClip)"><rect x="280" y="550" width="240" height="270" fill="url(#lay)"/></g>
+  <ellipse cx="400" cy="566" rx="108" ry="22" fill="#EFE9E0" stroke="#141310" stroke-width="3"/>
+  <ellipse cx="400" cy="566" rx="92" ry="16" fill="#D9D0C2" stroke="#141310" stroke-width="2" stroke-opacity=".4"/>
+  <path d="M300 606h200" stroke="#C25B34" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M330 806v18M470 806v18" stroke="#141310" stroke-width="2" stroke-dasharray="4 6" stroke-opacity=".4"/>
+
+  <path d="M256 824h288l-16 44c-3 8-10 12-18 12H290c-8 0-15-4-18-12z" fill="#FFFDFA" stroke="#141310" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="400" cy="824" rx="144" ry="24" fill="#EFE9E0" stroke="#141310" stroke-width="3"/>
+  <ellipse cx="400" cy="824" rx="120" ry="16" fill="#D9D0C2" stroke="#141310" stroke-width="2" stroke-opacity=".35"/>
+</svg>

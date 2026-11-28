@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — macruk</title>
+<meta name="description" content="Send a brief to macruk: custom printing, personalisation, prototyping, small batches or a general question.">
+<meta name="theme-color" content="#f7f3ed">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="contact">
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <div class="page-head__row">
+        <div class="stack gap-s">
+          <p class="eyebrow">Contact</p>
+          <h1>Tell us what you’re trying to make.</h1>
+        </div>
+        <p class="small muted" style="max-width:34ch">A sentence is enough to start. If it’s a file, we’ll ask for it once we understand the job.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-bottom:clamp(2rem,4vw,3rem)">
+    <div class="contact-grid">
+
+      <form class="contact-card" data-demo novalidate>
+        <div class="grid-2" style="gap:.9rem">
+          <div class="field">
+            <label for="c-name">Name</label>
+            <input class="input" id="c-name" name="name" type="text" autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input class="input" id="c-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="c-type">What is this about</label>
+          <select class="select" id="c-type" name="type">
+            <option>Custom printing</option>
+            <option>Personalisation</option>
+            <option>Prototyping</option>
+            <option>Small batch</option>
+            <option>A product question</option>
+            <option>Partnership</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="c-msg">The brief</label>
+          <textarea class="textarea" id="c-msg" name="message" placeholder="What does it need to do? Rough size, quantity and any deadline are useful."></textarea>
+        </div>
+
+        <button class="btn btn--primary" type="submit">Send enquiry</button>
+        <p class="form-note">By sending this you agree to be contacted about your enquiry. No marketing list.</p>
+        <div class="form-msg" role="status"></div>
+      </form>
+
+      <div class="stack gap-m">
+        <div class="contact-card">
+          <p class="eyebrow eyebrow--plain">Direct</p>
+          <div class="contact-row">
+            <span>Email</span>
+            <span><a data-cfg="contact.email" data-href-prefix="mailto:" data-label="to be confirmed">to be confirmed</a></span>
+          </div>
+          <div class="contact-row">
+            <span>Phone</span>
+            <span><a data-cfg="contact.phone" data-href-prefix="tel:" data-label="to be confirmed">to be confirmed</a></span>
+          </div>
+          <div class="contact-row">
+            <span>WhatsApp</span>
+            <span><a data-cfg="contact.whatsapp" data-href-prefix="https://wa.me/" data-label="to be confirmed">to be confirmed</a></span>
+          </div>
+          <div class="contact-row">
+            <span>Studio</span>
+            <span><span data-cfg="contact.address" data-label="address to be confirmed">address to be confirmed</span></span>
+          </div>
+          <div class="contact-row">
+            <span>Hours</span>
+            <span><span data-cfg="contact.hours" data-label="to be confirmed">to be confirmed</span></span>
+          </div>
+          <div class="contact-row">
+            <span>Reply time</span>
+            <span><span data-cfg="contact.responseTime" data-label="to be confirmed">to be confirmed</span></span>
+          </div>
+        </div>
+
+        <div class="contact-card" style="background:var(--ink);color:var(--paper);border-color:transparent">
+          <p class="eyebrow" style="color:rgba(247,243,237,.55)">Faster route</p>
+          <p style="font-size:1rem;line-height:1.5">Custom printing enquiries move fastest when the brief includes what the part must do, roughly how big it is and how many you need.</p>
+          <a class="btn btn--light btn--sm" href="custom-printing.html" style="align-self:flex-start">Read the process first</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--paper2" id="faq">
+    <div class="container">
+      <div class="shead">
+        <div class="shead__text">
+          <p class="eyebrow">Questions</p>
+          <h2 class="h2">Answered before you ask</h2>
+        </div>
+      </div>
+      <div class="acc" id="faqList" style="max-width:820px"></div>
+    </div>
+  </section>
+
+  <section class="container section--tight" style="padding-bottom:clamp(3rem,6vw,6rem)">
+    <div class="note">
+      <span><b>This is a design preview.</b> The form is not connected to a mailbox yet, and direct contact details are unconfirmed. Both are editable from the site configuration — no code changes needed.</span>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+</body>
+</html>
