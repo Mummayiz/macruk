@@ -37,7 +37,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Decor", "Lighting", "Desk"],
-      img: "assets/img/p-lamp.svg",
+      img: "assets/img/products/halo-lamp.jpg",
     },
     {
       id: "grid-organizer",
@@ -58,7 +58,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Workspace", "Storage", "Study"],
-      img: "assets/img/p-organizer.svg",
+      img: "assets/img/products/grid-organizer.jpg",
     },
     {
       id: "pebble-box",
@@ -79,7 +79,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Storage", "Gifting", "Travel"],
-      img: "assets/img/p-box.svg",
+      img: "assets/img/products/pebble-box.jpg",
     },
     {
       id: "orbit-keychain",
@@ -100,7 +100,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Fidget", "Everyday carry", "Gifting"],
-      img: "assets/img/p-spinner.svg",
+      img: "assets/img/products/orbit-keychain.jpg",
     },
     {
       id: "dock-keychain",
@@ -121,7 +121,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Everyday carry", "Travel", "Utility"],
-      img: "assets/img/p-phone.svg",
+      img: "assets/img/products/dock-keychain.jpg",
     },
     {
       id: "terra-planter",
@@ -142,7 +142,7 @@ window.MACRUK_DATA = {
       ],
       options: { colours: [], sizes: [] },
       tags: ["Plants", "Decor", "Desk"],
-      img: "assets/img/p-planter.svg",
+      img: "assets/img/products/terra-planter.jpg",
     },
   ],
 
@@ -250,12 +250,12 @@ window.MACRUK_DATA = {
   ],
 
   videos: [
-    { id: "v1", title: "Orbit spinner — first turn", dur: "0:14", cat: "Product demo", img: "assets/img/p-spinner.svg" },
-    { id: "v2", title: "Halo lamp, lights off", dur: "0:22", cat: "Product demo", img: "assets/img/p-lamp.svg" },
-    { id: "v3", title: "A layer going down", dur: "0:18", cat: "Behind the scenes", img: "assets/img/p-organizer.svg" },
-    { id: "v4", title: "Pebble lid tolerance test", dur: "0:11", cat: "Process", img: "assets/img/p-box.svg" },
-    { id: "v5", title: "Terra pot, assembled", dur: "0:16", cat: "Product demo", img: "assets/img/p-planter.svg" },
-    { id: "v6", title: "Dock in a pocket", dur: "0:09", cat: "UGC-style", img: "assets/img/p-phone.svg" },
+    { id: "v1", title: "Orbit — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/orbit-keychain.jpg", video: "assets/video/orbit-keychain.mp4" },
+    { id: "v2", title: "Halo — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/halo-lamp.jpg", video: "assets/video/halo-lamp.mp4" },
+    { id: "v3", title: "Grid — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/grid-organizer.jpg", video: "assets/video/grid-organizer.mp4" },
+    { id: "v4", title: "Pebble — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/pebble-box.jpg", video: "assets/video/pebble-box.mp4" },
+    { id: "v5", title: "Terra — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/terra-planter.jpg", video: "assets/video/terra-planter.mp4" },
+    { id: "v6", title: "Dock — turntable render", dur: "0:04", cat: "3D concept render", img: "assets/img/products/dock-keychain.jpg", video: "assets/video/dock-keychain.mp4" },
   ],
 
   faqs: [

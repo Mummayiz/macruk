@@ -1,0 +1,18 @@
+{
+  "name": "render",
+  "version": "1.0.0",
+  "description": "Optional local renderer for macruk concept imagery and turntable videos",
+  "main": "render.js",
+  "scripts": {
+    "stills": "node render.js stills",
+    "video": "node render.js video",
+    "qa": "node qa.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^25.19.0"
+  }
+}

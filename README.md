@@ -1,6 +1,6 @@
 # macruk — website
 
-A static, no-build prototype of the macruk website. Premium editorial product layout (FIG Living direction) with technical-drawing product art, built for both sides of the business: consumer products and studio services.
+A static, no-build website prototype for macruk. Product images and short videos are procedural 3D concept renders, not photographs or footage of manufactured products.
 
 ## Run it
 
@@ -18,7 +18,7 @@ python -m http.server 8099
 # http://127.0.0.1:8099
 ```
 
-No build step, no dependencies. Fonts load from Google Fonts; without a connection the site falls back to system fonts.
+No site build step. Fonts load from Google Fonts; without a connection the site falls back to system fonts. The optional render pipeline has its own Puppeteer dependency and is not needed to run the site.
 
 ## Structure
 
@@ -33,12 +33,19 @@ lab.html              Macruk LAB (education)
 videos.html           Video index
 about.html            Brand + philosophy
 contact.html          Enquiry form + FAQ
+checkout.html         Local quote request flow (no payment)
+account.html          Browser-local profile and history
+track.html            Browser-local enquiry lookup
+admin.html            Browser-local prototype dashboard
 assets/css/style.css  Design system: tokens, header, footer, cards
 assets/css/pages.css  Page composition: hero, splits, shop, PDP
 assets/js/config.js   ALL unconfirmed business details  ← edit here
 assets/js/data.js     Products, services, LAB posts, process, FAQ
 assets/js/ui.js       Header/footer, cart, wishlist, search, filters
-assets/img/*.svg      Product + diagram illustrations
+assets/js/commerce.js Browser-local quote, account, tracking, admin flows
+assets/img/products/  Procedural 3D concept renders
+assets/video/         Turntable concept-render MP4s
+tools/render/         Reproducible Three.js/Puppeteer render pipeline
 ```
 
 ## The placeholder rule
@@ -55,30 +62,33 @@ All of it lives in `assets/js/config.js`:
 | `legal.entity / gst / registeredAddress` | `null` → placeholder in footer |
 | `commerce.pricingPublished` | `false` → every price reads "Price on request" |
 | `commerce.shippingNote / returnsNote / deliveryNote` | `null` |
-| `features.accounts / orderTracking / reviews / press` | `false` |
+| `features.accounts / orderTracking / reviews / press` | local prototype flows only; reviews/press stay off |
 
 Fill a value in and the site updates everywhere — no markup edits.
 
-Set `commerce.pricingPublished: true` and add a `price` to any product in
-`data.js` to switch the whole site from "enquire" to real commerce (add-to-bag
-becomes the primary action and the cart subtotal switches on).
+Do not publish prices until confirmed. When real pricing and fulfilment are
+ready, connect a secure backend and payment provider; this static prototype
+intentionally does not charge customers.
 
 ## What is real vs. simulated
 
-**Working:** navigation, mega menu, search (client-side), category filters,
-sort, wishlist (localStorage), cart drawer and quantities (localStorage),
-product pages driven by URL, FAQ accordion, scroll reveals, mobile drawer.
+**Working in this browser:** navigation, search, category filters, sorting,
+wishlist and quote list (localStorage), product pages, FAQ, video playback,
+quote-request reference IDs, local profile, local enquiry lookup, local admin
+catalogue edits, enquiry archive and JSON export.
 
-**Not connected:** the enquiry form and newsletter show a "design preview"
-message and send nothing. Video tiles are placeholders and say so when clicked.
-There is no account system, order tracking or payment.
+**Not connected:** quote requests, forms, newsletter and admin records are not
+sent to macruk or shared between browsers. The local profile is not
+authentication; the admin page has no security boundary. There is no payment,
+real order fulfilment or cross-device tracking. A backend is required before
+accepting customer submissions or using the dashboard for business operations.
 
 ## Deliberate design decisions
 
-- **Product art is line illustration, not photography.** No product photos exist
-  yet, so the cards use a consistent technical-drawing language. Replace
-  `assets/img/p-*.svg` with real photography when it is shot — the layout is
-  built for 4:5 images and needs no change.
+- **Visuals are concept renders, not product photography.** Product concepts
+  are modelled procedurally in `tools/render/scene.js`, captured with
+  Puppeteer/Three.js and encoded as MP4 turntables with ffmpeg. Replace these
+  with photos and footage of approved physical products before launch.
 - **Warm paper palette + serif italic accent.** Colour and type are provisional
   (final brand colours and logo are unconfirmed). Change the tokens at the top
   of `style.css` and the entire site follows.
@@ -88,8 +98,8 @@ There is no account system, order tracking or payment.
 ## Next steps
 
 1. Confirm brand colours + final logo (swap the token block and `MARK` in `ui.js`).
-2. Shoot product photography and replace the SVGs.
-3. Wire the enquiry form to an inbox or CRM.
-4. Add an admin dashboard that writes the `config.js` values (currently hand-edited).
-5. If the catalogue grows past ~30 products, move to a real backend — this
-   front-end is structured to map onto one.
+2. Confirm the concepts, then capture photography/video of actual products.
+3. Connect enquiries and newsletter signup to a secure service.
+4. Implement real authentication, admin permissions, database storage and
+   payment/fulfilment before enabling commerce.
+5. Replace local prototype flows with the backend before production use.

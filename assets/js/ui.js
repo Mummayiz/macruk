@@ -8,6 +8,10 @@
 
   var C = window.MACRUK || {};
   var D = window.MACRUK_DATA || { products: [], categories: [], services: [], lab: [], videos: [], process: [], faqs: [] };
+  try {
+    var localProductEdits = JSON.parse(localStorage.getItem("macruk.productEdits") || "{}");
+    D.products.forEach(function (p) { if (localProductEdits[p.id]) Object.assign(p, localProductEdits[p.id]); });
+  } catch (ignore) {}
   var commerce = C.commerce || { pricingPublished: false, currencySymbol: "₹", locale: "en-IN" };
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -177,7 +181,7 @@
         '<div class="nav__spacer"></div>' +
         '<div class="nav__actions">' +
           '<button class="icon-btn" data-open="search" aria-label="Search products">' + I.search + "</button>" +
-          '<a class="icon-btn icon-btn--account" href="contact.html" aria-label="Contact and enquiries">' + I.user + "</a>" +
+          '<a class="icon-btn icon-btn--account" href="account.html" aria-label="Your account">' + I.user + "</a>" +
           '<button class="icon-btn" data-open="wish" aria-label="Saved items">' + I.heart +
             '<span class="count" data-wish-count data-empty="true">0</span></button>' +
           '<button class="icon-btn" data-open="cart" aria-label="Your bag">' + I.bag +
@@ -218,7 +222,7 @@
         (C.legal.entity ? esc(C.legal.entity) : "Legal entity " + tbd("to be confirmed")) + "</span>" +
         '<div class="foot-bottom__links">' +
           '<a href="contact.html">Contact</a><a href="about.html">About</a>' +
-          '<a href="lab.html">Macruk LAB</a><a href="contact.html#faq">FAQ</a>' +
+      '<a href="lab.html">Macruk LAB</a><a href="track.html">Find enquiry</a><a href="admin.html">Local dashboard</a><a href="contact.html#faq">FAQ</a>' +
         "</div>" +
         '<span>' + esc(C.brand.tagline) + "</span>" +
       "</div></div></footer>";
@@ -315,7 +319,7 @@
         (commerce.pricingPublished
           ? "Shipping and taxes calculated at checkout."
           : "Pricing is not published yet — every order is quoted individually before production.") + "</p>" +
-      '<a class="btn btn--primary btn--block" href="contact.html">Request a quote</a>';
+      '<a class="btn btn--primary btn--block" href="checkout.html">Request a quote</a>';
   }
 
   function renderWishDrawer() {
@@ -369,7 +373,7 @@
     var saved = wish.indexOf(p.id) > -1;
     return '<article class="pcard" data-reveal style="--d:' + (i % 4) * 70 + 'ms">' +
       '<a class="pcard__media" href="product.html?id=' + p.id + '" aria-label="' + esc(p.name) + '">' +
-        (p.status ? '<span class="pcard__flag">' + esc(p.status) + "</span>" : "") +
+        '<span class="pcard__flag">Concept render' + (p.status ? ' · ' + esc(p.status) : '') + "</span>" +
         '<img src="' + p.img + '" alt="' + esc(p.name) + '" loading="lazy">' +
       "</a>" +
       '<button class="pcard__wish' + (saved ? " is-on" : "") + '" data-wish="' + p.id + '" aria-label="Save ' + esc(p.name) + '" aria-pressed="' + saved + '">' + I.heart + "</button>" +
@@ -395,7 +399,7 @@
   }
 
   function videoCard(v, i) {
-    return '<article class="vcard" data-reveal style="--d:' + (i % 4) * 70 + 'ms">' +
+    return '<article class="vcard" data-video="' + esc(v.video || "") + '" data-title="' + esc(v.title) + '" data-poster="' + esc(v.img) + '" data-reveal style="--d:' + (i % 4) * 70 + 'ms">' +
       '<div class="vcard__media"><img src="' + v.img + '" alt="" loading="lazy">' +
         '<span class="vcard__dur">' + esc(v.dur) + "</span>" +
         '<div class="vcard__play"><span>' + I.play + "</span></div>" +
@@ -508,8 +512,8 @@
     document.title = p.name + " — macruk";
 
     root.innerHTML =
-      '<div class="pdp__gallery"><div class="pdp__main"><img src="' + p.img + '" alt="' + esc(p.name) + '"></div>' +
-        '<p class="form-note">Technical drawing. Product photography is in production.</p></div>' +
+      '<div class="pdp__gallery"><div class="pdp__main"><img src="' + p.img + '" alt="Concept render of ' + esc(p.name) + '"></div>' +
+        '<p class="form-note">Concept render for visualisation. Final product may differ.</p></div>' +
       '<div class="pdp__info">' +
         '<div class="pdp__crumb" id="pdpCrumb"></div>' +
         '<h1 class="pdp__h1">' + esc(p.name) + "</h1>" +
@@ -526,14 +530,12 @@
             '<span class="small muted">Names, initials and custom text available on request</span></div>' +
         "</div>" +
         '<div class="pdp__buy">' +
-          (commerce.pricingPublished
-            ? '<button class="btn btn--primary" style="flex:1" data-add="' + p.id + '">Add to bag</button>'
-            : '<a class="btn btn--primary" style="flex:1" href="contact.html?product=' + p.id + '">Enquire about this piece</a>') +
+          '<button class="btn btn--primary" style="flex:1" data-add="' + p.id + '">' + (commerce.pricingPublished ? 'Add to bag' : 'Add to quote list') + '</button>' +
           '<button class="btn btn--ghost" data-wish="' + p.id + '" aria-label="Save">' + I.heart + "</button>" +
         "</div>" +
         '<p class="form-note">' + (commerce.pricingPublished
           ? "Made to order. Lead time confirmed at checkout."
-          : "This piece is in development. Register your interest and we will confirm specification, price and availability with you directly.") + "</p>" +
+          : "This is a concept in development. Add it to a quote request; no payment is taken and availability is unconfirmed.") + "</p>" +
         '<div class="pdp__specs">' + p.specs.map(function (s) {
           return '<div class="spec"><span class="spec__k">' + esc(s.k) + "</span><span>" +
             (s.v ? esc(s.v) : tbd("to be confirmed")) + "</span></div>";
@@ -559,18 +561,23 @@
       f.addEventListener("submit", function (e) {
         e.preventDefault();
         var msg = f.querySelector(".form-msg");
+        var payload = {};
+        new FormData(f).forEach(function (value, name) { payload[name] = value; });
+        var inbox = store.get("enquiries", []);
+        inbox.unshift({ id: "ENQ-" + Date.now().toString(36).toUpperCase(), date: new Date().toISOString(), type: f.getAttribute("data-kind") || "Enquiry", fields: payload });
+        store.set("enquiries", inbox);
         if (msg) {
           msg.classList.add("is-on");
-          msg.innerHTML = "<span>" + tbd("design preview") + "</span><span>This form is not connected to a backend yet — nothing was sent. Wire it to your inbox or CRM when the site goes live.</span>";
+          msg.innerHTML = "<span>Saved in this browser</span><span>Your message is saved locally for this prototype; it has not been sent to macruk.</span>";
         }
-        toast("Form preview — not submitted");
+        toast("Enquiry saved on this device");
       });
     });
 
     $$("[data-newsletter-btn]").forEach(function (b) {
       b.addEventListener("click", function () {
         var input = b.parentElement.querySelector("input");
-        if (input && input.value) { toast("Thanks — newsletter is not connected yet"); input.value = ""; }
+        if (input && input.value) { var subs = store.get("subscribers", []); if (subs.indexOf(input.value) < 0) subs.push(input.value); store.set("subscribers", subs); toast("Saved on this device"); input.value = ""; }
         else toast("Enter an email to preview the flow");
       });
     });
@@ -664,7 +671,18 @@
       if (t.hasAttribute("data-remove")) { setQty(t.getAttribute("data-remove"), 0); return; }
       if (t.hasAttribute("data-remove-wish")) { toggleWish(t.getAttribute("data-remove-wish")); return; }
       if (t.classList.contains("vcard")) {
-        toast("Video not published yet — coming soon");
+        if (t.getAttribute("data-video")) {
+          var player = document.getElementById("videoPlayer");
+          if (!player) {
+            player = document.createElement("div"); player.id = "videoPlayer"; player.className = "video-player";
+            player.innerHTML = '<div class="video-player__box"><button class="video-player__close" aria-label="Close video">×</button><video controls playsinline></video><p></p></div>';
+            document.body.appendChild(player);
+            player.addEventListener("click", function (ev) { if (ev.target === player || ev.target.closest(".video-player__close")) { player.querySelector("video").pause(); player.classList.remove("is-open"); } });
+          }
+          var v = player.querySelector("video"); v.src = t.getAttribute("data-video"); v.poster = t.getAttribute("data-poster");
+          player.querySelector("p").textContent = t.getAttribute("data-title") + " · concept render";
+          player.classList.add("is-open"); v.play().catch(function () {});
+        } else toast("Video not published yet");
       }
     });
 
