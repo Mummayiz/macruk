@@ -484,6 +484,8 @@ input, select, textarea { font: inherit; color: inherit; }
   letter-spacing: -0.03em;
 }
 .drawer-nav a span { font-family: var(--font-mono); font-size: 0.6rem; color: var(--muted); }
+.drawer-nav button { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 0.95rem 0; border-bottom: 1px solid var(--line-soft); text-align: left; font-family: var(--font-display); font-size: 1.35rem; letter-spacing: -0.03em; }
+.drawer-nav button span { font-family: var(--font-mono); font-size: 0.6rem; color: var(--muted); }
 
 /* cart line ---------------------------------------------------------------- */
 
@@ -882,7 +884,21 @@ input, select, textarea { font: inherit; color: inherit; }
   :root { --header-h: 62px; }
   .pgrid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; }
   .pcard__title { font-size: 0.9rem; }
+  .pcard__wish { width: 40px; height: 40px; opacity: 1; transform: none; }
   .step { grid-template-columns: 40px 1fr; }
   .step__tag { display: none; }
   .foot-bottom { flex-direction: column; align-items: flex-start; }
+  .input, .select, .textarea, .commerce-form input, .commerce-form textarea { font-size: 16px; }
+}
+
+@media (max-width: 640px) {
+  .nav__actions .icon-btn { width: 44px; height: 44px; }
+  .nav__actions { gap: 0; }
+}
+
+@media (max-width: 360px) {
+  .nav { gap: 0.35rem; }
+  .brand { gap: 0.4rem; }
+  .brand__word { font-size: 1.2rem; }
+  .nav__actions [data-open="wish"] { display: none; }
 }

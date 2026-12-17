@@ -274,11 +274,13 @@
     $("#drawerFoot").hidden = true;
     var items = C.nav.concat([
       { label: "Contact", href: "contact.html" },
-      { label: "Categories", href: "categories.html" }
+      { label: "Categories", href: "categories.html" },
+      { label: "Account", href: "account.html" },
+      { label: "Find enquiry", href: "track.html" }
     ]);
     $("#drawerBody").innerHTML = '<nav class="drawer-nav">' + items.map(function (i) {
       return '<a href="' + i.href + '">' + esc(i.label) + "<span>→</span></a>";
-    }).join("") + "</nav>" +
+    }).join("") + '<button type="button" data-open="wish">Saved items <span>→</span></button></nav>' +
       '<p class="small muted" style="margin-top:1.5rem">' + esc(C.brand.tagline) + "</p>";
   }
 
@@ -498,7 +500,15 @@
       boxes.forEach(function (b) { b.checked = false; }); apply();
     });
     if ($("#filtersToggle")) $("#filtersToggle").addEventListener("click", function () {
-      $(".filters").classList.toggle("is-open");
+      var panel = $(".filters");
+      var open = panel.classList.toggle("is-open");
+      $("#filtersToggle").setAttribute("aria-expanded", String(open));
+    });
+    ["#filtersClose", "#filtersScrim"].forEach(function (sel) {
+      if ($(sel)) $(sel).addEventListener("click", function () {
+        $(".filters").classList.remove("is-open");
+        if ($("#filtersToggle")) $("#filtersToggle").setAttribute("aria-expanded", "false");
+      });
     });
     apply();
   }

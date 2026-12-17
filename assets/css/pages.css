@@ -459,6 +459,10 @@
     box-shadow: var(--shadow-2);
   }
   .filters.is-open { transform: none; }
+  .filters__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; }
+  .filters-close { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line-soft); border-radius: 50%; font-size: 1.5rem; }
+  .filters-scrim { display: none; position: fixed; inset: 0; z-index: 94; background: rgba(20,19,16,.34); }
+  .filters.is-open + .filters-scrim { display: block; }
   .filters-toggle { display: inline-flex; }
   .pdp__gallery { position: static; }
   .cta-band { grid-template-columns: 1fr; }
