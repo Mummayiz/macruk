@@ -20,6 +20,13 @@ python -m http.server 8099
 
 No site build step. Fonts load from Google Fonts; without a connection the site falls back to system fonts. The optional render pipeline has its own Puppeteer dependency and is not needed to run the site.
 
+## Deployment
+
+The production site is hosted on Vercel at <https://macruk.vercel.app/>. The
+Vercel project is connected to the GitHub repository, so pushes to `main`
+trigger production deployments. `.vercelignore` keeps the local rendering
+toolchain and large frame captures out of the uploaded site.
+
 ## Structure
 
 ```
